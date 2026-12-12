@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+*.log
+jarvis_memory.json
+jarvis_reminders.json

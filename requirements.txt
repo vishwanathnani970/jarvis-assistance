@@ -1,0 +1,4 @@
+google-genai
+PyAudio
+pyttsx3
+SpeechRecognition
