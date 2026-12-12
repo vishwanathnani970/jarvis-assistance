@@ -27,4 +27,3 @@ except sr.RequestError as e:
 except Exception as e:
     print("Error:", repr(e))
 
-
